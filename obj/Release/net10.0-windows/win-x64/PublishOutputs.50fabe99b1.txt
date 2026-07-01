@@ -1,0 +1,2 @@
+C:\Users\Isaac\Desktop\work\TeamProject\26_1_루디_재고관리\publish\single-file\StockManagerApp.pdb
+C:\Users\Isaac\Desktop\work\TeamProject\26_1_루디_재고관리\publish\single-file\StockManagerApp.exe
