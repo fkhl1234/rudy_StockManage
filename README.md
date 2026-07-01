@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # StockManagerApp
 
 This is the WPF version of the inventory screen prototype.
@@ -26,3 +27,7 @@ Or open `StockManagerApp.csproj` in Visual Studio and run with `F5`.
 - Dark green search box with inline guide text
 - Clickable inventory cards
 - Lightweight edit popup for item details
+=======
+# rudy_StockManage
+'26년도 루디프로젝트 아르바이트 재고관리 프로그램
+>>>>>>> 95ea20ed98844741dd4411d08a30b4033aa729c7
